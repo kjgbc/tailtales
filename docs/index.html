@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TailTales — Solana Long-Tail Data Stories</title>
+<meta name="description" content="TailTales turns real CoinGecko data into daily stories from Solana's long tail: biggest movers, volume surges, new pools, ecosystem pulse and volatility watch.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="eyebrow">CoinGecko “Long Tail” Hackathon &times; Superteam Earn &middot; Track: Analytics, Data &amp; Media</p>
+    <h1>TailTales</h1>
+    <p class="tagline">Solana Long-Tail Data Stories — every story told with real numbers, never invented catalysts.</p>
+    <div class="hero-meta">
+      <div class="stat"><span class="stat-label">Prize pool</span><span class="stat-value">$6,250 USDC</span><span class="stat-sub">1st $3,000 &middot; 2nd $2,000 &middot; 3rd $1,250</span></div>
+      <div class="stat"><span class="stat-label">Data source</span><span class="stat-value">CoinGecko API</span><span class="stat-sub">+ GeckoTerminal trending pools</span></div>
+      <div class="stat"><span class="stat-label">Snapshot</span><span class="stat-value" id="snapshot-date">—</span><span class="stat-sub" id="snapshot-status">Loading data&hellip;</span></div>
+    </div>
+    <p class="hero-note">Stories are generated from a live-fetched snapshot of Solana-ecosystem tokens. Figures are labelled with their snapshot date. “Why it moved” is limited to what the data shows.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="briefing" aria-labelledby="briefing-title">
+    <h2 id="briefing-title">Daily Briefing</h2>
+    <article class="briefing-card">
+      <h3 id="briefing-heading">—</h3>
+      <p id="briefing-summary">Loading&hellip;</p>
+      <ul id="briefing-highlights" class="highlights"></ul>
+    </article>
+  </section>
+
+  <section id="stories" aria-labelledby="stories-title">
+    <h2 id="stories-title">Story Feed</h2>
+    <p class="section-intro">Five stories from the 2026-12-07 snapshot. Each card shows the headline, the lede, three data bullets, a 7-day price chart where available, and the token's Solana mint address.</p>
+    <div id="story-feed" class="feed"></div>
+    <p id="feed-error" class="error" hidden></p>
+  </section>
+
+  <section id="archive" aria-labelledby="archive-title">
+    <h2 id="archive-title">Story Archive</h2>
+    <ul id="archive-list" class="archive"></ul>
+  </section>
+
+  <section id="methodology" aria-labelledby="method-title">
+    <h2 id="method-title">Methodology</h2>
+    <div class="method-grid">
+      <article>
+        <h3>How stories are generated</h3>
+        <p>Each story type is a deterministic rule over real numbers — no language model, no invented catalyst:</p>
+        <ul>
+          <li><strong>Biggest Mover</strong> — top 24h gainer among Solana-ecosystem tokens with market cap under $100M.</li>
+          <li><strong>Volume Surge</strong> — highest 24h volume / market cap ratio in the long tail.</li>
+          <li><strong>New Pool Spotlight</strong> — youngest trending pool on GeckoTerminal, judged by age, liquidity and 24h volume.</li>
+          <li><strong>Solana Ecosystem Pulse</strong> — SOL price plus breadth: gainers vs losers across the top 50.</li>
+          <li><strong>Volatility Watch</strong> — widest 7-day price range from the token's market chart.</li>
+        </ul>
+        <p><strong>Honesty rule:</strong> “why it moved” is only what the data shows (e.g. “volume 1.11&times; its market cap”). We never invent a news event, partnership or listing as the cause.</p>
+      </article>
+      <article>
+        <h3>How CoinGecko API is used</h3>
+        <p>Keyless public endpoints, fetched sequentially and cached locally as a JSON snapshot:</p>
+        <ul>
+          <li><code>GET /coins/markets</code> — Solana-ecosystem tokens, 24h &amp; 7d changes, volume, market cap.</li>
+          <li><code>GET /coins/{id}/market_chart?days=7</code> — 7-day price history for each story chart.</li>
+          <li><code>GET /search/trending</code> — what the market is watching.</li>
+          <li>GeckoTerminal <code>/networks/solana/trending_pools</code> — new-pool data.</li>
+        </ul>
+        <p>Free tier is about 5 calls per minute, so the site ships the snapshot and works fully offline from it. A “Refresh live” attempt falls back to the snapshot with a clear label when the API is unreachable.</p>
+      </article>
+      <article>
+        <h3>How Solana is used</h3>
+        <ul>
+          <li>Every token is identified by its <strong>Solana mint address</strong>, taken from CoinGecko's <code>platforms.solana</code> field or GeckoTerminal pool relationships.</li>
+          <li>Each card links to <strong>Solscan</strong> so anyone can verify the token on-chain.</li>
+          <li>SOL price and ecosystem totals give the market context for every story.</li>
+          <li>A story digest can be carried in an unsigned Memo-program transaction template (see the project repo, <code>src/solana_memo.py</code>) — 0 SOL moves, the user signs in their own wallet.</li>
+          <li>Payout, if the entry wins, is in USDC via Superteam Earn.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Data by CoinGecko API &middot; Pool data by GeckoTerminal &middot; TailTales — Long Tail Hackathon, Analytics, Data &amp; Media track.</p>
+    <p class="foot-note">All figures come from the public CoinGecko snapshot dated <span id="foot-date">2026-12-07</span>. Nothing on this page is financial advice.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
