@@ -1,0 +1,107 @@
+[
+  {
+    "fee_payer": "YOUR_WALLET_ADDRESS",
+    "instructions": [
+      {
+        "accounts": [],
+        "data": "TailTales 2026-12-07 | BCGame Coin (BC) up +24.9% in 24h -- Solana's biggest long-tail mover | 24h change: +24.9% (7d: -23.3%)",
+        "program": "Memo",
+        "program_id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr"
+      }
+    ],
+    "label": "TailTales story memo -- UNSIGNED TEMPLATE",
+    "lamports": 0,
+    "memo_bytes": 126,
+    "memo_max_bytes": 566,
+    "network": "solana-mainnet",
+    "recent_blockhash": "FETCH_AT_SIGNING_TIME",
+    "sol_transferred": 0,
+    "story_id": "biggest-mover-2026-12-07",
+    "story_type": "biggest-mover",
+    "warning": "UNSIGNED TEMPLATE -- sign in your own wallet before sending. No SOL moves in this transaction."
+  },
+  {
+    "fee_payer": "YOUR_WALLET_ADDRESS",
+    "instructions": [
+      {
+        "accounts": [],
+        "data": "TailTales 2026-12-07 | OmniBridge Bridged Zcash (Solana) (ZEC) leads the long tail on volume: 0.48x its market cap in 24h | 24h volume / market cap: 0.48x",
+        "program": "Memo",
+        "program_id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr"
+      }
+    ],
+    "label": "TailTales story memo -- UNSIGNED TEMPLATE",
+    "lamports": 0,
+    "memo_bytes": 154,
+    "memo_max_bytes": 566,
+    "network": "solana-mainnet",
+    "recent_blockhash": "FETCH_AT_SIGNING_TIME",
+    "sol_transferred": 0,
+    "story_id": "volume-surge-2026-12-07",
+    "story_type": "volume-surge",
+    "warning": "UNSIGNED TEMPLATE -- sign in your own wallet before sending. No SOL moves in this transaction."
+  },
+  {
+    "fee_payer": "YOUR_WALLET_ADDRESS",
+    "instructions": [
+      {
+        "accounts": [],
+        "data": "TailTales 2026-12-07 | Pool spotlight: Blip / WBTC -- $2.69M traded in 24h | 24h volume: $2.69M | liquidity: $49.76K",
+        "program": "Memo",
+        "program_id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr"
+      }
+    ],
+    "label": "TailTales story memo -- UNSIGNED TEMPLATE",
+    "lamports": 0,
+    "memo_bytes": 116,
+    "memo_max_bytes": 566,
+    "network": "solana-mainnet",
+    "recent_blockhash": "FETCH_AT_SIGNING_TIME",
+    "sol_transferred": 0,
+    "story_id": "new-pool-spotlight-2026-12-07",
+    "story_type": "new-pool-spotlight",
+    "warning": "UNSIGNED TEMPLATE -- sign in your own wallet before sending. No SOL moves in this transaction."
+  },
+  {
+    "fee_payer": "YOUR_WALLET_ADDRESS",
+    "instructions": [
+      {
+        "accounts": [],
+        "data": "TailTales 2026-12-07 | Solana pulse: SOL $60.49 (+4.4% 24h), 75 of 100 ecosystem tokens green | SOL: $60.49 (24h +4.4%, 7d -14.7%)",
+        "program": "Memo",
+        "program_id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr"
+      }
+    ],
+    "label": "TailTales story memo -- UNSIGNED TEMPLATE",
+    "lamports": 0,
+    "memo_bytes": 130,
+    "memo_max_bytes": 566,
+    "network": "solana-mainnet",
+    "recent_blockhash": "FETCH_AT_SIGNING_TIME",
+    "sol_transferred": 0,
+    "story_id": "solana-pulse-2026-12-07",
+    "story_type": "solana-pulse",
+    "warning": "UNSIGNED TEMPLATE -- sign in your own wallet before sending. No SOL moves in this transaction."
+  },
+  {
+    "fee_payer": "YOUR_WALLET_ADDRESS",
+    "instructions": [
+      {
+        "accounts": [],
+        "data": "TailTales 2026-12-07 | Volatility watch: BCGame Coin (BC) swung 67.0% between its 7d low and high | 7d range: $0.019049 - $0.031803 (67.0%)",
+        "program": "Memo",
+        "program_id": "MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr"
+      }
+    ],
+    "label": "TailTales story memo -- UNSIGNED TEMPLATE",
+    "lamports": 0,
+    "memo_bytes": 139,
+    "memo_max_bytes": 566,
+    "network": "solana-mainnet",
+    "recent_blockhash": "FETCH_AT_SIGNING_TIME",
+    "sol_transferred": 0,
+    "story_id": "volatility-watch-2026-12-07",
+    "story_type": "volatility-watch",
+    "warning": "UNSIGNED TEMPLATE -- sign in your own wallet before sending. No SOL moves in this transaction."
+  }
+]
